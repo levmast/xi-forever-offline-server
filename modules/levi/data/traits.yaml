@@ -1,0 +1,96 @@
+# levi: Geomancer and Rune Fencer traits without Seekers of Adoulin (CatsEyeXI style).
+# Every GEO/RUN trait rank tagged "content: soa" loses the tag, so it works while ENABLE_SOA = 0.
+# Generated from data/traits.yaml; RFC 7396 merge, null removes the key.
+
+traits:
+  accuracy_bonus:
+    jobs:
+      run:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+  magic_defense_bonus:
+    jobs:
+      run:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+        5: {content: null}
+        6: {content: null}
+        7: {content: null}
+  max_hp_boost:
+    jobs:
+      run:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+        5: {content: null}
+  max_mp_boost:
+    jobs:
+      geo:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+  auto_regen:
+    jobs:
+      run:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+  conserve_mp:
+    jobs:
+      geo:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+        5: {content: null}
+        6: {content: null}
+        7: {content: null}
+  clear_mind:
+    jobs:
+      geo:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+        5: {content: null}
+  elemental_celerity:
+    jobs:
+      geo:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+  cardinal_chant:
+    jobs:
+      geo:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+  tenacity:
+    jobs:
+      run:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+        5: {content: null}
+        6: {content: null}
+  inquartata:
+    jobs:
+      run:
+        1: {content: null}
+        2: {content: null}
+        3: {content: null}
+        4: {content: null}
+  curative_recantation:
+    jobs:
+      geo:
+        1: {content: null}
+  primeval_zeal:
+    jobs:
+      geo:
+        1: {content: null}

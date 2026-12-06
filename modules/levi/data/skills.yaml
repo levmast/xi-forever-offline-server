@@ -1,0 +1,6 @@
+# levi: CatsEyeXI job changes to skill ranks.
+# https://www.bg-wiki.com/ffxi/CatsEyeXI_Systems/Jobs
+
+skills:
+  ranks:
+    club: {dnc: e} # Dancer: "Club skill added at E."
