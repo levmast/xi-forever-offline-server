@@ -261,5 +261,10 @@ custom/lua/squad_reload.lua
 # Weddings (2009 wedding service, out of era on purpose; ported from KiplingFFXI). Dev launcher: Era > Out-of-era content
 wedding
 
+# levi: WotG + Scholar/Dancer/Geomancer/Rune Fencer the CatsEyeXI way (see modules/levi/README.md).
+# Also turns on modules/levi/data (traits, skills, Geomantic Reservoirs). The WotG switch itself is settings/zz_levi.lua.
+levi/lua
+levi/sql
+
 # Loaded LAST: overrides here win over the era/phoenix folders above (fast travel, always on)
 custom/late
